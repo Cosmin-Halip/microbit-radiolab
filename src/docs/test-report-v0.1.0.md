@@ -89,6 +89,44 @@ PLR = (Packets Lost / Packets Transmitted) × 100%
 - Communication resumed successfully following reconnection
   without requiring a transmitter restart.
 
+### 5.4 Hardware Demonstration
+
+The following photographs demonstrate the operating states
+of the two physical micro:bit V1 nodes running identical
+firmware.
+
+- Node A — Yellow board, black USB cable.
+- Node B — Pink board, white USB cable.
+
+The boards were positioned closer together for photographic
+documentation. The communication performance tests were
+conducted at approximately 60 cm.
+
+#### Idle State
+
+![Idle state](images/v0.1.0/idle-state.jpg)
+
+Both nodes are initialized and ready to transmit
+or receive messages.
+
+#### Transmission from Node A to Node B
+
+![A to B](images/v0.1.0/transmission-a-b.jpg)
+
+Node A displays S, indicating transmission.
+Node B displays R, indicating reception.
+
+#### Transmission from Node B to Node A
+
+![B to A](images/v0.1.0/transmission-b-a.jpg)
+
+The communication direction is reversed without
+modifying or reprogramming either node.
+
+#### Video Demonstration
+
+[View bidirectional communication demonstration](videos/v0.1.0/radio-demo.mp4)  
+
 ## 6. Known Limitations
 
 ### 6.1 Protocol Limitations
