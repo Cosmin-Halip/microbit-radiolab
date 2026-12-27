@@ -136,7 +136,7 @@ Functional testing was conducted indoors at approximately
 These results represent a limited functional evaluation under
 the specified test conditions.
 
-[Detailed experimental results and limitations](src/docs/test-report-v0.1.0.md)
+[Detailed experimental results and limitations](docs/test-report-v0.1.0.md)
 
 ## Known Limitations
 
