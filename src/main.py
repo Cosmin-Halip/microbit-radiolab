@@ -1,4 +1,4 @@
-from microbit import display, Image, button_a, button_b, sleep
+from microbit import display, button_a, button_b, sleep
 import radio
 
 # Initialize radio communication
